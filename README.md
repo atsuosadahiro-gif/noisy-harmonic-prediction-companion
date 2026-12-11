@@ -7,14 +7,20 @@ Companion to Atsuo Sadahiro,
 - Research ID: PRED-NOISE-P1
 - Version: v1.0.0-RC1
 - ORCID: 0009-0007-0245-0426
+- [Zenodo DOI](https://doi.org/10.5281/zenodo.25094852)
+- [GitHub Release](https://github.com/atsuosadahiro-gif/noisy-harmonic-prediction-companion/releases/tag/manuscript-v1.0.0-RC1)
 
 ## Research Scope
 
-Minimax harmonic prediction under deterministic bounded errors, critical exponents, coordinate selection, and the distinction between ellipsoidal and box errors.
+Minimax harmonic prediction under deterministic bounded errors, coordinate selection, fractional critical exponents, and the distinction between ellipsoidal and box errors.
+
+## Manuscript
+
+The preprint is publicly available on GitHub and Zenodo.
 
 ## Reproducibility
 
-The original computational archive is currently unavailable for public release.
+The original computational archive is currently unavailable. This is a manuscript-only release.
 
 ## Verification Scope
 
@@ -25,7 +31,3 @@ This work was primarily AI-generated.
 ## License
 
 Manuscript: CC BY 4.0
-
-## Archive
-
-Zenodo DOI pending.
